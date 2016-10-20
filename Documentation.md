@@ -53,3 +53,5 @@ This documentation does not document JavaScript native functions. It only docume
 * [`System.sendRaw()`]()
 * [`System.favor()`]()
 
+
+\* = This function is not supported yet, but is strongly considered for being implemented soon.

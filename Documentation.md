@@ -33,6 +33,12 @@ This documentation does not document JavaScript native functions. It only docume
 * [`Text.ALIGN`]()
 * [`Text.BASELINE`]()
 * [`ComponentEvents`]()
+* [`Button.WIDTH`]()
+* [`Button.HEIGHT`]()
+* [`Button.FILL`]()
+* [`Button.STROKE`]()
+* [`Button.OUTLINE`]()
+* [`Button.FONT`]()
 
 ###Constructors###
 * [`System.Window`]()

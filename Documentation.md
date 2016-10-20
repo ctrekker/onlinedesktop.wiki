@@ -7,4 +7,44 @@ This documentation does not document JavaScript native functions. It only docume
 * [`Application`]()
 * [`ApplicationExecutor`]()
 * [`ApplicationCompiler`]()
-* [`ConsoleWindow`\*]()
+* [`ConsoleWindow`\*]()  
+
+###Prototypes###
+* [`Array.prototype.swap()`]()
+* [`Array.prototype.remove()`]()
+* [`Array.prototype.findID()`]()
+* [`CanvasRenderingContext2D.prototype.clear()`]()
+* [`Image.prototype.getIcon()`]()
+* [`String.prototype.toHex()`]()
+* [`String.prototype.fromHex()`]()
+
+###Functions###
+* [`program()`]()
+* [`getWidthIndex()`]()
+* [`defined()`]()
+
+##lang.js##
+###Global Variables###
+* [`System`]()
+* [`ShapeType`]()
+* [`TextAlign`]()
+* [`TextBaseline`]()
+* [`Text.FONT`]()
+* [`Text.ALIGN`]()
+* [`Text.BASELINE`]()
+* [`ComponentEvents`]()
+
+###Constructors###
+* [`System.Window`]()
+* [`Graphics`]()
+* [`Shape`]()
+* [`Line`]()
+* [`Text`]()
+* [`Component`]()
+* [`Button`]()
+
+###Functions###
+* [`System.println()`]()
+* [`System.sendRaw()`]()
+* [`System.favor()`]()
+

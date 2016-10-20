@@ -4,7 +4,7 @@ This documentation does not document JavaScript native functions. It only docume
 ##OS.js##
 ###Constructors###
 * [`Window`]()
-* `Application`
-* `ApplicationExecutor`
-* `ApplicationCompiler`
-* `ConsoleWindow`\*
+* [`Application`]()
+* [`ApplicationExecutor`]()
+* [`ApplicationCompiler`]()
+* [`ConsoleWindow`\*]()
